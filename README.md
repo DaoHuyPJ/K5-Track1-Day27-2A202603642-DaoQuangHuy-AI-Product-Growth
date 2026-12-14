@@ -112,8 +112,6 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 ## 2. Trả lời sếp (3 dòng)
 
-<!-- Viết ở Trạm 5, sau khi đã tô màu dashboard. Mỗi dòng một câu, có số. -->
-
-- Đèn bật trước: <!-- Điền: id và tên chỉ số, đang bao nhiêu, màu gì (XANH / VÀNG / ĐỎ / XÁM) -->
-- Luật chạy đầu tiên: <!-- Điền: "Luật N", vì số nào trong Khối 2 vượt ngưỡng nào -->
-- Tôi sẽ KHÔNG: <!-- Điền: việc bạn sẽ không làm dù đèn đỏ (vế KHÔNG THÌ của luật đó) -->
+- Đèn bật trước: L1 · Giữ chân tuần 4, đợt mới nhất còn 20%, dưới mép đỏ 20,5%: ĐỎ (hai đợt trước là 37% và 34%).
+- Luật chạy đầu tiên: Luật 1, vì L1 đợt 3 = 20% < 20,5%; mới 1 trong 2 đợt cần có nên hôm nay chưa chạy, đợt 4 cũng đỏ thì cắt 50% ngân sách quảng cáo ngay.
+- Tôi sẽ KHÔNG: đổ thêm quảng cáo hay tung khuyến mãi để bù người rời, vì đợt 3 tụt đúng sau chiến dịch quảng cáo lớn.
