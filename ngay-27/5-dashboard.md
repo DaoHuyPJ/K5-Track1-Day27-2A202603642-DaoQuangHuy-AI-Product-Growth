@@ -39,11 +39,11 @@ Mỗi cổng đúng **một** chỉ số gác cổng, một ngưỡng có số, 
 
 | Cổng | Chỉ số | Ngưỡng | Bằng chứng | Nếu trượt |
 |---|---|---|---|---|
-| Ngày 30 | <!-- TODO --> | <!-- TODO --> | <!-- TODO --> | <!-- TODO: FIX / PIVOT / KILL + việc gì --> |
-| Ngày 60 | <!-- TODO --> | <!-- TODO --> | <!-- TODO --> | <!-- TODO --> |
-| Ngày 90 | <!-- TODO --> | <!-- TODO --> | <!-- TODO --> | <!-- TODO --> |
+| Ngày 30 (13/01/2027) | Số người đã rời trước tuần 4 được phỏng vấn, có ghi một lý do chính | ≥ 15 người | File `phong-van-nguoi-roi.csv`: mã ẩn danh, ngày gọi, lý do chính | FIX: trong 1 tuần gọi bù cho đủ 15 người, dừng mọi việc sửa sản phẩm chưa có lý do rời đi kèm |
+| Ngày 60 (12/02/2027) | L2 · Kích hoạt tuần đầu, gộp 2 đợt đăng ký 18–31/01 (xong trước Tết) | ≥ 65% | Báo cáo theo đợt, xuất từ bảng sự kiện của app | FIX (một lần duy nhất cho L2): thay toàn bộ luồng mở đầu bằng một nút ghi cuộc họp |
+| Ngày 90 (14/03/2027) | L1 · Giữ chân tuần 4, đợt đăng ký 08–14/02 | ≥ 33% (giữa mép đỏ 20,5% và mép xanh 45%) | Báo cáo theo đợt, xuất từ bảng sự kiện của app | PIVOT: ngừng quảng cáo cho cá nhân, mang sản phẩm chào thử 5 đội làm việc nhỏ trả tiền theo nhóm |
 
-- KILL CRITERIA: <!-- TODO: một câu, có số, có ngày (dd/mm/yyyy) -->
+- KILL CRITERIA: Nếu đến 14/03/2027 L1 của đợt đăng ký 08–14/02 vẫn < 20,5%, dừng hẳn gói cá nhân và toàn bộ quảng cáo của Keeply.
 
 ## Chưa đo được
 

@@ -1,49 +1,43 @@
 # Trạm 4 · Luật xử lý
 
-Cách làm: [docs/06](../docs/06-tram-4-luat.md). Khuôn: **NẾU** chỉ số vượt mức · **TRONG / TRÊN** bao lâu hoặc bao nhiêu khách · **VÀ** mẫu đủ lớn (khi số dễ nhiễu) · **THÌ** hành động bắt đầu bằng động từ · **KHÔNG THÌ** điều bị cấm.
+Sản phẩm: Keeply (B2C). Ngưỡng lấy từ [3-thresholds.md](3-thresholds.md). `⏹` là luật ngừng.
 
-- Chọn 5 chỉ số quan trọng nhất, ưu tiên chỉ số báo sớm; mỗi chỉ số một luật. Ghi `id` ở tiêu đề luật.
-- Ngưỡng trong NẾU lấy từ `3-thresholds.md`.
-- Luật ngừng (vế THÌ bảo bạn dừng một việc đang làm): thêm `⏹` cuối tiêu đề. **Ít nhất 2 luật ⏹.**
-- Vế THÌ không dùng: xem xét, cân nhắc, đánh giá lại, theo dõi thêm.
-- Vế KHÔNG THÌ: phản xạ đầu tiên của bạn khi đèn này đỏ, viết thành điều cấm.
-- Dòng `VÀ` tuỳ chọn: không cần thì xoá dòng đó.
+## Luật 1 · L1 Giữ chân tuần 4 ⏹
+- NẾU: L1 < 20,5%
+- TRONG: 2 đợt đăng ký theo tuần liên tiếp
+- VÀ: mỗi đợt ≥ 200 tài khoản mới, và ngày 22–28 của đợt không rơi vào tuần Tết (05–11/02/2027) vì khi đó ít ai họp
+- THÌ: cắt 50% ngân sách quảng cáo ngay thứ Hai, và gọi cho 10 người đã rời ở tuần 1–4 trong 5 ngày làm việc để ghi lý do rời
+- KHÔNG THÌ: không đổ thêm quảng cáo để bù số người rời, không tung khuyến mãi kéo lượt cài mới
 
-## Luật 1 · <!-- TODO: id chỉ số, thêm ⏹ nếu là luật ngừng -->
-- NẾU: <!-- TODO: id, phép so sánh, ngưỡng bằng số -->
-- TRONG: <!-- TODO: bao lâu (2 tuần, 2 đợt liên tiếp …) hoặc trên bao nhiêu khách -->
-- VÀ: <!-- tuỳ chọn: mẫu đủ lớn, ví dụ "mỗi đợt ≥ … người" -->
-- THÌ: <!-- TODO: động từ + việc cụ thể làm được sáng thứ Hai tới -->
-- KHÔNG THÌ: <!-- TODO: điều bị cấm -->
+## Luật 2 · L2 Kích hoạt tuần đầu ⏹
+- NẾU: L2 < 45%
+- TRONG: 2 đợt đăng ký theo tuần liên tiếp
+- VÀ: mỗi đợt ≥ 200 tài khoản mới
+- THÌ: đóng băng mọi tính năng mới trong 2 tuần, và cắt một bước đứng trước biên bản đầu tiên, chọn bước có nhiều người bỏ nhất
+- KHÔNG THÌ: không gửi thêm thông báo, email nhắc để kéo lượt mở app; không nới định nghĩa kích hoạt để con số đẹp lên
 
-## Luật 2 · <!-- TODO -->
-- NẾU: <!-- TODO -->
-- TRONG: <!-- TODO -->
-- VÀ: <!-- tuỳ chọn -->
-- THÌ: <!-- TODO -->
-- KHÔNG THÌ: <!-- TODO -->
+## Luật 3 · L3 Chi phí AI nhóm dùng nặng
+- NẾU: L3 > 95.000đ/người/tháng
+- TRONG: 2 tuần liên tiếp
+- VÀ: nhóm 10% có ≥ 30 người, tức ≥ 300 người trả tiền
+- THÌ: giới hạn phút ghi mỗi tháng được chạy bằng mô hình đắt, phần vượt chuyển sang mô hình rẻ hơn, và tách gói dùng nặng có giá riêng cho người đăng ký mới
+- KHÔNG THÌ: không tăng giá gói 99.000đ của tất cả mọi người, không hạ chất lượng biên bản của 90% người còn lại
 
-## Luật 3 · <!-- TODO -->
-- NẾU: <!-- TODO -->
-- TRONG: <!-- TODO -->
-- VÀ: <!-- tuỳ chọn -->
-- THÌ: <!-- TODO -->
-- KHÔNG THÌ: <!-- TODO -->
+## Luật 4 · O3 CAC ⏹
+- NẾU: O3 > 497.000đ/người trả tiền mới
+- TRONG: 2 tuần liên tiếp
+- VÀ: mỗi tuần ≥ 50 người trả tiền mới
+- THÌ: tắt kênh quảng cáo có CAC cao nhất trong 2 tuần, giữ nguyên ngân sách các kênh còn lại
+- KHÔNG THÌ: không chuyển tiền của kênh vừa tắt sang kênh khác, không giảm giá tháng đầu để kéo CAC xuống
 
-## Luật 4 · <!-- TODO -->
-- NẾU: <!-- TODO -->
-- TRONG: <!-- TODO -->
-- VÀ: <!-- tuỳ chọn -->
-- THÌ: <!-- TODO -->
-- KHÔNG THÌ: <!-- TODO -->
-
-## Luật 5 · <!-- TODO -->
-- NẾU: <!-- TODO -->
-- TRONG: <!-- TODO -->
-- VÀ: <!-- tuỳ chọn -->
-- THÌ: <!-- TODO -->
-- KHÔNG THÌ: <!-- TODO -->
+## Luật 5 · G1 Tỷ lệ huỷ hằng tháng
+- NẾU: G1 > 8,5%
+- TRONG: 1 kỳ gia hạn trọn tháng
+- VÀ: đầu tháng có ≥ 300 người trả tiền
+- THÌ: gọi cho 15 người vừa huỷ trong 5 ngày làm việc, và sửa lý do huỷ được nhắc nhiều nhất trước kỳ gia hạn sau
+- KHÔNG THÌ: không tặng mã giảm giá giữ chân, không giấu nút huỷ, không đổ thêm quảng cáo để lấp số người đã mất
 
 ## Guardrail
 
-- <!-- TODO: chỉ số nào không được xấu đi khi bạn đẩy chỉ số nào, ở mức nào. Ví dụ dạng: "Khi đẩy [chỉ số chính] lên, [chỉ số khác] không được vượt [mức]; vượt thì thay đổi đó không tính là thắng." -->
+- Khi đẩy L1 hoặc L2 lên, O1 (chi phí AI mỗi người trả tiền) không được vượt 29.000đ/tháng; vượt thì thay đổi đó không tính là thắng và phải hoàn tác.
+- Khi kéo L3 xuống theo Luật 3, L1 không được giảm quá 2 điểm % so với đợt ngay trước; giảm quá thì gỡ giới hạn.
