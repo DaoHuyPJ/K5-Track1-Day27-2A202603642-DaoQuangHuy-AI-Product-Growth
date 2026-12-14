@@ -23,6 +23,7 @@
 - Đợt 1 và 2 rơi rồi đi ngang ở 35% và 32%. Đợt 3, sau chiến dịch quảng cáo lớn, vẫn rơi: tuần 4 còn 20%, tuần 6 còn 13%.
 - Nuôi 9.000 người miễn phí tốn 22,5 triệu đồng/tháng, nhiều hơn chi phí AI của cả 610 người trả tiền (17,08 triệu).
 - L1 lấy thẳng đường giữ chân của Khối 2. Đường này bắt đầu từ 100% ở W0 nên có thể chỉ đếm người đã ghi biên bản, trong khi L1 đếm mọi tài khoản mới. Nếu vậy L1 thật còn thấp hơn 20%, màu vẫn là đỏ.
+- Theo mức đèn của deck, chi phí AI nhóm nặng ở Khối 1 (85.000 ÷ 99.000 ≈ 0,86 doanh thu) đã vượt mốc đỏ 0,6. L3 để XÁM vì chưa có số tháng đầu, không phải vì an toàn.
 
 ## 5 luật (⏹ = luật ngừng)
 
